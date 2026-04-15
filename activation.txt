@@ -1,0 +1,4 @@
+& "C:\Vaibhav\Backup\Projects\GEN & AGENTIC AI PROJECTS\SIRA\env\Scripts\activate.ps1"
+
+
+"McKinsey/Bain level thinking" refers to the high-stakes, analytical, and structured problem-solving approach employed by elite management consulting firms (collectively known as MBB—McKinsey, BCG, and Bain). It is a mentality characterized by breaking down ambiguous, complex business challenges into manageable parts to generate actionable, high-impact recommendations for C-suite executives.
